@@ -1,13 +1,13 @@
-# aDoctor v2.0.9 — 精密診断・追加診断受付互換
-> Current UAT: aDoctor v2.0.9. Strategy policy: see CLAUDE_PROJECT_INSTRUCTIONS.md.
+# aDoctor v2.0.10 — 精密診断・追加診断受付互換
+> Current UAT: aDoctor v2.0.10. Strategy policy: see CLAUDE_PROJECT_INSTRUCTIONS.md.
 
-# aDoctor Claude v2.0.0
+# aDoctor Claude
 
 aDoctorのClaude Project版です。SIMS Managerから受け取った1記事のEvidence Packageを精密診断し、`SIMS_DOCTOR_CASE_RESULT_V2` をSBMへ返します。Writer / Creator / Mergeへの最終紹介状生成はSBMが担当します。
 
 ## Current release
 
-`1.5.2`
+`2.0.10`
 
 
 ### v1.5.3

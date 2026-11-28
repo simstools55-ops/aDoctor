@@ -1,26 +1,26 @@
 {
   "deployment_manifest_version": "1.1",
   "package_name": "SIMS-Article-Doctor-Claude",
-  "package_version": "2.0.9",
+  "package_version": "2.0.10",
   "shared_version": "3.5.0",
-  "package_variant": "One-pass Strategy Navigator UAT candidate",
+  "package_variant": "Unified distribution UAT candidate",
   "upload_method": "SET_PROJECT_INSTRUCTIONS_AND_UPLOAD_KNOWLEDGE_FILES",
   "required_files": [
-    "CLAUDE_PROJECT_INSTRUCTIONS.md",
-    "PRODUCT_IDENTITY.json",
-    "VERSION",
-    "SHARED_VERSION",
-    "CLAUDE_PACKAGE_MANIFEST.json",
-    "CLAUDE_DEPLOYMENT_MANIFEST.json",
-    "contracts/SIMS_INFO_CHANGE_DOCTOR_RESPONSE_V1.schema.json"
+    "01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
+    "02_コンテキスト/01_DOCTOR_DIAGNOSIS.md",
+    "02_コンテキスト/03_TREATMENT_AND_FOLLOWUP.md",
+    "02_コンテキスト/05_EVIDENCE_AND_SAFETY.md",
+    "02_コンテキスト/04_INFORMATION_UPDATE.md",
+    "02_コンテキスト/02_SEO_KNOWLEDGE.md",
+    "02_コンテキスト/06_SBM_CONTRACTS.md",
+    "02_コンテキスト/07_SHARED_KNOWLEDGE.md",
+    "02_コンテキスト/SIMS_FOLLOWUP_DOCTOR_V1.schema.json",
+    "はじめにお読みください.txt"
   ],
-  "project_instructions_file": "CLAUDE_PROJECT_INSTRUCTIONS.md",
+  "project_instructions_file": "01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
   "knowledge_directories": [
-    "Knowledge/",
-    "Runtime/",
-    "contracts/",
-    "shared/",
-    "Examples/"
+    "02_コンテキスト/"
   ],
-  "generated_at": "2026-10-19"
+  "generated_at": "2026-11-28",
+  "distribution_root": "distribution/"
 }

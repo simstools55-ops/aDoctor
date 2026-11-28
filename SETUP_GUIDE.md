@@ -1,7 +1,14 @@
-# Claude Project投入手順
+# aDoctor v2.0.10
 
-1. ClaudeのSIMS Article Doctor Projectを開く。
-2. 既存のProject Knowledgeファイルを削除する。
-3. このZIPを解凍し、`Claude-Upload`フォルダー内の全ファイルとフォルダーをProject Knowledgeへ投入する。
-4. `Claude-Upload/CLAUDE_PROJECT_INSTRUCTIONS.md`の全文をClaude ProjectのInstructionsへ貼り付ける。
-5. `VERSION`が `1.5.1`、`SHARED_VERSION`が `3.5.0`であることを確認する。
+Claudeへの設定はRepositoryルートの `distribution/はじめにお読みください.txt` を参照。
+
+- `01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md`
+- `02_コンテキスト/01_DOCTOR_DIAGNOSIS.md`
+- `02_コンテキスト/02_SEO_KNOWLEDGE.md`
+- `02_コンテキスト/03_TREATMENT_AND_FOLLOWUP.md`
+- `02_コンテキスト/04_INFORMATION_UPDATE.md`
+- `02_コンテキスト/05_EVIDENCE_AND_SAFETY.md`
+- `02_コンテキスト/06_SBM_CONTRACTS.md`
+- `02_コンテキスト/07_SHARED_KNOWLEDGE.md`
+- `02_コンテキスト/SIMS_FOLLOWUP_DOCTOR_V1.schema.json`
+- `はじめにお読みください.txt`
