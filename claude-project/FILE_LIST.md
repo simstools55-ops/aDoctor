@@ -1,6 +1,6 @@
-# aDoctor v2.0.10
+# aDoctor v2.1.0-PC — プロジェクトコーディネーター対応正式配布版（2026-12-14）
 
-Claudeへの設定はRepositoryルートの `distribution/はじめにお読みください.txt` を参照。
+配布正本 distribution/ のファイルのみ使用。
 
 - `01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md`
 - `02_コンテキスト/01_DOCTOR_DIAGNOSIS.md`
@@ -11,4 +11,5 @@ Claudeへの設定はRepositoryルートの `distribution/はじめにお読み�
 - `02_コンテキスト/06_SBM_CONTRACTS.md`
 - `02_コンテキスト/07_SHARED_KNOWLEDGE.md`
 - `02_コンテキスト/SIMS_FOLLOWUP_DOCTOR_V1.schema.json`
+- `02_コンテキスト/08_DOCTOR_INSTRUCTION_RULES.md`
 - `はじめにお読みください.txt`

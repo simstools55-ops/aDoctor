@@ -1,8 +1,9 @@
 {
   "package_name": "SIMS-Article-Doctor-Claude",
-  "package_version": "2.0.10",
+  "package_version": "2.1.0",
   "product_code": "DOCTOR",
   "compatible_product_versions": [
+    "2.1.0",
     "2.0.4",
     "2.0.3"
   ],
@@ -23,6 +24,7 @@
     "SIMS_DOCTOR_CASE_RESULT_V2"
   ],
   "deployment_method": "distribution/",
-  "generated_at": "2026-11-28",
-  "package_variant": "Unified distribution UAT candidate"
+  "generated_at": "2026-12-14",
+  "package_variant": "Project Coordinator",
+  "distribution_version": "2.1.0-PC"
 }

@@ -1,26 +1,28 @@
 {
   "deployment_manifest_version": "1.1",
   "package_name": "SIMS-Article-Doctor-Claude",
-  "package_version": "2.0.10",
+  "package_version": "2.1.0",
   "shared_version": "3.5.0",
-  "package_variant": "Unified distribution UAT candidate",
+  "package_variant": "Project Coordinator",
   "upload_method": "SET_PROJECT_INSTRUCTIONS_AND_UPLOAD_KNOWLEDGE_FILES",
   "required_files": [
     "01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
     "02_コンテキスト/01_DOCTOR_DIAGNOSIS.md",
-    "02_コンテキスト/03_TREATMENT_AND_FOLLOWUP.md",
-    "02_コンテキスト/05_EVIDENCE_AND_SAFETY.md",
-    "02_コンテキスト/04_INFORMATION_UPDATE.md",
     "02_コンテキスト/02_SEO_KNOWLEDGE.md",
+    "02_コンテキスト/03_TREATMENT_AND_FOLLOWUP.md",
+    "02_コンテキスト/04_INFORMATION_UPDATE.md",
+    "02_コンテキスト/05_EVIDENCE_AND_SAFETY.md",
     "02_コンテキスト/06_SBM_CONTRACTS.md",
     "02_コンテキスト/07_SHARED_KNOWLEDGE.md",
     "02_コンテキスト/SIMS_FOLLOWUP_DOCTOR_V1.schema.json",
+    "02_コンテキスト/08_DOCTOR_INSTRUCTION_RULES.md",
     "はじめにお読みください.txt"
   ],
   "project_instructions_file": "01_指示/CLAUDE_PROJECT_INSTRUCTIONS.md",
   "knowledge_directories": [
     "02_コンテキスト/"
   ],
-  "generated_at": "2026-11-28",
-  "distribution_root": "distribution/"
+  "generated_at": "2026-12-14",
+  "distribution_root": "distribution/",
+  "distribution_version": "2.1.0-PC"
 }

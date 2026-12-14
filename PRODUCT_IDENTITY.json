@@ -4,8 +4,8 @@
   "repository_name": "SIMS-Article-Doctor-Claude",
   "repository_type": "CLAUDE_PACKAGE",
   "runtime": "CLAUDE_PROJECT",
-  "package_version": "2.0.10",
-  "product_compatibility": "2.0.10",
+  "package_version": "2.1.0",
+  "product_compatibility": "2.1.0",
   "platform_compatibility": "1.x",
   "shared_version": "3.5.0",
   "compatible_product_versions": [
@@ -14,6 +14,8 @@
     "2.0.3"
   ],
   "role": "Single-article precision diagnosis and return to SBM for specialist referral generation; no treatment execution",
-  "notes": "Manager request gate aligned to existing SIMS_DOCTOR_SINGLE_CASE_REQUEST_V2; obsolete standalone SIMS-A/1 envelope requirement removed. Shared v3.5.0 preserved.",
-  "package_variant": "Unified distribution UAT candidate"
+  "notes": "内部製品バージョン: 2.1.0。配布識別: PC。配布正本は distribution/。Instructions 1件（12966文字）、コンテキスト 9件。正式Claude配布ZIPと同一内容。既存契約・Shared・過去の開発資料を維持。旧分割ソースからの再ビルドおよび正式番号での実機再試験は未実施。",
+  "package_variant": "Project Coordinator",
+  "release_status": "RELEASED_WITH_DOCUMENTED_LIMITATION",
+  "distribution_version": "2.1.0-PC"
 }
